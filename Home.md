@@ -1,4 +1,4 @@
 # Documentation for the Dog Project
 
 * Information about the dataset
-* [[Strategy for de-duplication|nameofwikipage]]
+* [[Strategy for de-duplication|Deduplication Strategy]]
